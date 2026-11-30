@@ -35,6 +35,8 @@ Redmine에 할당한 일감을 AI CLI의 기획·구현·검증 단계로 연결
 
 기술: Python, SQLite, Codex CLI, Claude CLI, Redmine REST API, PowerShell
 
+[사례 읽기 · 실행 기록 보기](https://kky.ai.kr/case/ai-pipeline)
+
 ### 수질연구모니터링
 
 수질·기상·유량·위성 데이터를 한 지도에서 탐색하는 개인 연구용 플랫폼입니다.
